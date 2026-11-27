@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="MAXII Tech — desenvolvimento web, sistemas, dados e automação.">
+<title>MAXII Tech | Soluções inteligentes</title>
+<link rel="stylesheet" href="css/maze.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+<div class="wrap nav">
+<a class="brand" href="#inicio" aria-label="MAXII Tech início">
+<svg width="37" height="37" viewBox="0 0 80 80" aria-hidden="true">
+<path d="M8 58V8H72V18 M72 34V72H8 M20 48V20H51V31H35V48H20 M28 72V60H52V46H61V34" fill="none" stroke="#f8fafc" stroke-width="5" stroke-linejoin="round"/>
+<path d="M8 65H21V55H43V39H59V26H78" fill="none" stroke="#2dd4bf" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="8" cy="65" r="4" fill="#2dd4bf"/>
+</svg>
+<span>MA<span class="accent">XII</span>
+<small>TECH</small>
+</span>
+</a>
+<button class="menu" aria-label="Abrir menu" aria-expanded="false">☰</button>
+<nav>
+<a href="#inicio">Início</a>
+<a href="#servicos">Soluções</a>
+<a href="#projetos">Projetos</a>
+<a href="#sobre">Sobre</a>
+</nav>
+<a class="btn" href="#contato">Fale conosco ↗</a>
+</div>
+</header>
+<main>
+<section class="hero" id="inicio">
+<div class="wrap hero-inner">
+<div>
+<div class="eyebrow">Tecnologia & inovação</div>
+<h1>Problemas complexos.<span>Soluções inteligentes.</span>
+</h1>
+<p class="lead">Transformamos desafios em caminhos mais simples com desenvolvimento web, sistemas, dados e automação.</p>
+<div class="actions">
+<a href="#contato" class="btn">Encontre sua solução →</a>
+<a href="#projetos" class="btn secondary">Conheça nossos projetos</a>
+</div>
+</div>
+<div class="visual">
+<svg class="maze" viewBox="0 0 340 340" role="img" aria-label="Labirinto com um caminho turquesa que leva à saída">
+<defs>
+<filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+<feGaussianBlur stdDeviation="4" result="b"/>
+<feMerge>
+<feMergeNode in="b"/>
+<feMergeNode in="SourceGraphic"/>
+</feMerge>
+</filter>
+<linearGradient id="wall" x2="1" y2="1">
+<stop stop-color="#bdc9d6"/>
+<stop offset="1" stop-color="#63778b"/>
+</linearGradient>
+<radialGradient id="ball">
+<stop stop-color="#ffffff"/>
+<stop offset=".45" stop-color="#99f6e4"/>
+<stop offset="1" stop-color="#14b8a6"/>
+</radialGradient>
+</defs>
+<rect x="13" y="13" width="314" height="314" rx="18" fill="#0a1421" stroke="#223849" stroke-width="1"/>
+<g id="walls" stroke="#52677c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+</g>
+<path id="route" fill="none" stroke="#2dd4bf" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" opacity=".13"/>
+<path id="trail" fill="none" stroke="#2dd4bf" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" filter="url(#glow)"/>
+<circle id="ballDot" r="8" fill="url(#ball)" filter="url(#glow)"/>
+<path d="M321 31l8 7-8 7" fill="none" stroke="#2dd4bf" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+<div class="visual-caption">
+<span class="status">
+</span>
+<span id="mazeStatus">Encontrando o caminho</span>
+</div>
+<button class="replay" id="replay">↻ Repetir percurso</button>
+</div>
+</div>
+</section>
+<section class="content" id="servicos">
+<div class="wrap">
+<div class="eyebrow">O que fazemos</div>
+<h2>Tecnologia a serviço do seu negócio.</h2>
+<p class="intro">Soluções digitais pensadas para simplificar a operação, melhorar a presença online e transformar informações em decisões.</p>
+<div class="cards">
+<article class="card">
+<div class="ico">&lt;/&gt;</div>
+<h3>Desenvolvimento web</h3>
+<p>Sites institucionais e landing pages modernas, rápidas e responsivas.</p>
+</article>
+<article class="card">
+<div class="ico">▦</div>
+<h3>Sistemas personalizados</h3>
+<p>Aplicações web que organizam processos e atendem às necessidades do seu negócio.</p>
+</article>
+<article class="card">
+<div class="ico">↗</div>
+<h3>Automação & IA</h3>
+<p>Automatização de tarefas repetitivas e integração de ferramentas para ganhar produtividade.</p>
+</article>
+<article class="card">
+<div class="ico">▥</div>
+<h3>Dados & Analytics</h3>
+<p>Dashboards, indicadores e análises para enxergar oportunidades com clareza.</p>
+</article>
+</div>
+</div>
+</section>
+<section class="content" id="projetos">
+<div class="wrap">
+<div class="eyebrow">Portfólio</div>
+<h2>Ideias que ganham forma.</h2>
+<p class="intro">Conheça alguns dos projetos que estamos construindo.</p>
+<div class="projects">
+<article class="project">
+<div class="project-art">
+<div class="mock">
+<div class="mock-head">PagGest · Painel financeiro</div>
+<div class="mock-grid">
+<div>Recebimentos<b>R$ —</b>
+</div>
+<div>Em aberto<b>—</b>
+</div>
+<div>Alunos<b>—</b>
+</div>
+</div>
+<div class="mock-lines">
+<i>
+</i>
+<i>
+</i>
+<i>
+</i>
+</div>
+</div>
+</div>
+<div class="project-body">
+<span class="tag">Protótipo web</span>
+<h3>PagGest</h3>
+<p>Proposta de sistema para organizar cobranças escolares, matrículas e acompanhamento de pagamentos.</p>
+<span class="note">Ilustração conceitual da interface.</span>
+</div>
+</article>
+<article class="project">
+<div class="project-art bakery">
+<div class="bakery-mock">
+<small>PADARIA & PIZZARIA</small>
+<strong>Padaria Florida</strong>
+<small>SABOR E TRADIÇÃO</small>
+<span>Conheça nossos sabores</span>
+</div>
+</div>
+<div class="project-body">
+<span class="tag">Projeto web</span>
+<h3>Padaria Florida</h3>
+<p>Site institucional responsivo para apresentar produtos, serviços e informações do estabelecimento.</p>
+<a href="https://padaria-florida.vercel.app/" target="_blank" rel="noopener noreferrer">Conhecer projeto ↗</a>
+<p class="note">Ilustração conceitual da interface.</p>
+</div>
+</article>
+</div>
+</div>
+</section>
+<section class="content" id="sobre">
+<div class="wrap about">
+<div>
+<div class="eyebrow">Sobre a MAXII</div>
+<h2>Todo desafio tem um caminho.</h2>
+<p class="intro">A MAXII Tech nasce com o propósito de tornar a tecnologia mais acessível e útil para empresas. Unimos desenvolvimento, experiência em dados e automação para criar soluções com foco nas necessidades reais de cada negócio.</p>
+</div>
+<div class="steps">
+<div class="step">
+<b>01</b>
+<div>
+<h3>Entender</h3>
+<p>Conhecemos seu negócio, seus desafios e suas prioridades.</p>
+</div>
+</div>
+<div class="step">
+<b>02</b>
+<div>
+<h3>Encontrar o caminho</h3>
+<p>Definimos a solução e as tecnologias adequadas ao seu objetivo.</p>
+</div>
+</div>
+<div class="step">
+<b>03</b>
+<div>
+<h3>Construir e evoluir</h3>
+<p>Desenvolvemos, testamos e refinamos a solução.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="content" id="contato">
+<div class="wrap">
+<div class="contact">
+<div class="eyebrow" style="justify-content:center">Vamos conversar</div>
+<h2>Qual desafio vamos resolver juntos?</h2>
+<p>Conte um pouco sobre seu negócio e descubra como a tecnologia pode ajudar.</p>
+<a class="btn" href="https://www.instagram.com/maxii.tech/" target="_blank" rel="noopener noreferrer">Fale pelo Instagram ↗</a>
+</div>
+</div>
+</section>
+</main>
+<footer>
+<div class="wrap foot">
+<span>© <span id="year">
+</span> MAXII Tech</span>
+<span>Tecnologia com propósito.</span>
+<a href="https://www.instagram.com/maxii.tech/" target="_blank" rel="noopener noreferrer">@maxii.tech ↗</a>
+</div>
+</footer>
+<script src="js/maze.js" defer>
+</script>
+<script src="js/main.js" defer>
+</script>
+</body>
+</html>
+

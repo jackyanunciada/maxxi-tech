@@ -1,0 +1,14 @@
+.visual{position:relative;padding:30px;display:grid;place-items:center}
+
+.visual:before{content:'';position:absolute;inset:0;background-image:linear-gradient(#25394c35 1px,transparent 1px),linear-gradient(90deg,#25394c35 1px,transparent 1px);background-size:30px 30px;mask-image:radial-gradient(ellipse,#000 25%,transparent 72%);pointer-events:none}
+
+.maze{width:100%;max-width:460px;position:relative;filter:drop-shadow(0 16px 28px #0005)}
+
+.visual-caption{position:relative;display:flex;align-items:center;gap:9px;color:var(--muted);font-size:11px;letter-spacing:2px;margin-top:20px;text-transform:uppercase}
+
+.status{width:8px;height:8px;border-radius:50%;background:var(--teal);box-shadow:0 0 13px var(--teal)}
+
+.replay{background:none;border:1px solid var(--line);border-radius:6px;color:var(--muted);padding:7px 12px;cursor:pointer;margin-top:14px;position:relative;font:inherit;font-size:12px}
+
+.replay:hover{color:var(--teal)}
+
